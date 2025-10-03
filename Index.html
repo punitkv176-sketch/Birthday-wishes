@@ -1,0 +1,48 @@
+# Birthday-wishes
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Birthday, Dost!</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            padding: 50px;
+            background-color: #f0f0f0;
+            color: #333;
+        }
+        #wish {
+            font-size: 2em;
+            color: #e91e63;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>जन्मदिन मुबारक हो! 🎉</h1>
+    <p>यह विश खास तौर पर आपके लिए चुनी गई है:</p>
+    <div id="wish"></div>
+
+    <script>
+        // यूनिक बर्थडे विशेज की लिस्ट
+        const wishes = [
+            "आपका यह साल खुशियों और सफलता से भरा हो!",
+            "दुआ है कि आपकी हर ख्वाहिश पूरी हो जाए। Happy B'day!",
+            "ज़िंदगी का हर पल आपके लिए एक खूबसूरत तोहफा लाए।",
+            "आपकी मुस्कान हमेशा यूँ ही बनी रहे। जन्मदिन की ढेरों शुभकामनाएँ!",
+            "यह साल आपके लिए सबसे यादगार हो। पार्टी टाइम! 🥳"
+        ];
+
+        // रैंडम विश चुनने का फंक्शन
+        function getRandomWish() {
+            const randomIndex = Math.floor(Math.random() * wishes.length);
+            return wishes[randomIndex];
+        }
+
+        // विश को पेज पर दिखाना
+        document.getElementById('wish').innerText = getRandomWish();
+    </script>
+
+</body>
+</html>
